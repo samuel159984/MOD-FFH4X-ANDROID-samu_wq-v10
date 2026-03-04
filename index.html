@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel Full</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+html, body{
+width:100%;
+height:100%;
+background:#111;
+color:white;
+}
+
+.painel{
+width:100%;
+height:100%;
+background:#000;
+overflow-y:auto;
+}
+
+.topo{
+background:#ff0000;
+padding:12px;
+font-weight:bold;
+display:flex;
+justify-content:space-between;
+}
+
+.conteudo{
+padding:25px;
+max-width:900px;
+margin:auto;
+}
+
+.titulo{
+color:#ff0000;
+margin-bottom:15px;
+font-size:20px;
+font-weight:bold;
+}
+
+.linha{
+margin:10px 0;
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+input[type="checkbox"],
+input[type="radio"]{
+accent-color:#ff0000;
+cursor:pointer;
+}
+
+select{
+width:100%;
+background:#111;
+color:white;
+border:1px solid #ff0000;
+padding:8px;
+margin-top:5px;
+}
+
+/* Slider estilo imagem */
+.slider-container{
+display:flex;
+align-items:center;
+gap:10px;
+margin-top:10px;
+}
+
+.numero-box{
+width:50px;
+height:30px;
+background:#ff0000;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+border-radius:4px;
+}
+
+input[type="range"]{
+flex:1;
+appearance:none;
+height:6px;
+background:#333;
+border-radius:5px;
+outline:none;
+}
+
+input[type="range"]::-webkit-slider-thumb{
+appearance:none;
+width:16px;
+height:16px;
+background:#ff0000;
+border-radius:50%;
+cursor:pointer;
+}
+
+hr{
+margin:25px 0;
+border:1px solid #222;
+}
+</style>
+</head>
+
+<body>
+
+<div class="painel">
+
+<div class="topo">
+<span>▼ MOD FFH4XANDROID samu_wq v10</span>
+<span>X</span>
+</div>
+
+<div class="conteudo">
+
+<div class="titulo"></div>
+
+<div class="linha">
+<input type="checkbox">
+<label>Aimbot Legit</label>
+</div>
+
+<div class="linha">
+<input type="checkbox">
+<label>Ativar Aimbot</label>
+</div>
+
+<label>Regular Fov</label>
+<div class="slider-container">
+<div class="numero-box" id="valor">0</div>
+<input type="range" min="0" max="100" value="0" id="slider">
+</div>
+
+<br>
+
+<label>Puxada</label>
+<select>
+<option>Cabeça</option>
+<option>Pescoço</option>
+<option>Peito</option>
+</select>
+
+<br><br>
+
+<label>Tipo de Aimbot</label>
+
+<div class="linha">
+<input type="radio" name="tipo">
+<label>Ao Atirar</label>
+</div>
+
+<div class="linha">
+<input type="radio" name="tipo">
+<label>Ao Olhar</label>
+</div>
+
+<hr>
+
+<div class="titulo"></div>
+
+—————————————————————————————————————–
+<div class="linha"><input type="checkbox"><label>ESP Fire</label></div>
+<div class="linha"><input type="checkbox"><label>ESP Alert</label></div>
+<div class="linha"><input type="checkbox"><label>ESP Count</label></div>
+—————————————————————————————————————–
+<div class="linha"><input type="checkbox"><label>Ativar ESP</label></div>
+<div class="linha"><input type="checkbox"><label>ESP Linha</label></div>
+<div class="linha"><input type="checkbox"><label>ESP Caixa</label></div>
+<div class="linha"><input type="checkbox"><label>ESP Nome</label></div>
+<div class="linha"><input type="checkbox"><label>ESP Distance</label></div>
+<div class="linha"><input type="checkbox"><label>ESP HealthBar</label></div>
+
+
+
+
+
+</div>
+</>
+
+<script>
+const slider = document.getElementById("slider");
+const valor = document.getElementById("valor");
+
+slider.addEventListener("input", function(){
+valor.textContent = this.value;
+});
+</script>
+
+</body>
+</html>
